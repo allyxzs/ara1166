@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420">
+<rect width="720" height="420" fill="#1c0a0d"/>
+<text x="36" y="52" fill="#ff7b7b" font-family="sans-serif" font-size="27" font-weight="700">ARA 1166 - Caregiver Guide (demo)</text>
+<text x="36" y="120" fill="#f4f6fb" font-family="sans-serif" font-size="19">Clarity</text>
+<rect x="190" y="96" width="380" height="34" rx="10" fill="#ff7b7b"/>
+<text x="582" y="120" fill="#ffb3ab" font-family="sans-serif" font-size="19">76%</text>
+<text x="36" y="196" fill="#f4f6fb" font-family="sans-serif" font-size="19">Familiarity</text>
+<rect x="190" y="172" width="200" height="34" rx="10" fill="#ff7b7b"/>
+<text x="402" y="196" fill="#ffb3ab" font-family="sans-serif" font-size="19">40%</text>
+<text x="36" y="272" fill="#f4f6fb" font-family="sans-serif" font-size="19">Terms</text>
+<rect x="190" y="248" width="300" height="34" rx="10" fill="#ff7b7b"/>
+<text x="502" y="272" fill="#ffb3ab" font-family="sans-serif" font-size="19">60%</text>
+<text x="36" y="348" fill="#f4f6fb" font-family="sans-serif" font-size="19">Steps</text>
+<rect x="190" y="324" width="425" height="34" rx="10" fill="#ff7b7b"/>
+<text x="627" y="348" fill="#ffb3ab" font-family="sans-serif" font-size="19">85%</text>
+</svg>
